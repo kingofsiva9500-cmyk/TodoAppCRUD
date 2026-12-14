@@ -1,0 +1,112 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.title{
+  text-align: center;
+  margin-top: 2%;
+  font-weight: 200;
+  color: #6061B6;
+}
+.head-container{
+  display: flex;
+  justify-content: center;
+  gap: 2%;
+  margin-top: 1%;
+}
+.input{
+  padding:5px;
+  width: 23vw;
+ border: 2px solid #6061B6;
+ 
+}
+.btn{
+  padding:8px 4%;
+  background:#6061B6;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius:4px;
+  cursor: pointer;
+}
+.hollmain-container{
+  margin-top: 4%;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-main{
+  display: flex;
+  justify-content: space-around;
+  gap: 30%;
+}
+.bottom-holl{
+  display: flex;
+  justify-content: center;
+}
+.bottom-main {
+  border: 1px solid black;
+  width: 20vw;
+  height: 30vh;
+}
+.todo-container{
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 3%;
+  margin-left: 13%;
+  gap: 15px;
+ 
+}
+.todo-card{
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  width: 25vw;
+  gap: 15px;
+  padding: 16px;
+ background: #30AFFF;
+}
+.btn-container{
+  display: flex;
+  justify-content: flex-end;
+  gap: 6%;
+ 
+}
+.btn-green{
+  padding: 2px 12%;
+  margin-top: 7%;
+}
+.btn-red{
+   padding: 2px 12%;
+  margin-top: 7%;
+}
+.welcome{
+  text-align: center;
+  margin-top: 10%;
+  color:#6061B6 ;
+}
+.in{
+   /* height: 30px; */
+   padding: 2%;
+   width: 22vw;
+   border: none;
+   outline: none;
+}
+.update-container{
+  display: flex;
+  gap: 2%;
+}
+.update{
+  padding: 2px 15px;
+ background: rgb(0, 200, 255);
+  outline: none;
+  border: none;
+  cursor:pointer;
+  color: white;
+}
+.update-select{
+  outline: none;
+  border: none;
+}

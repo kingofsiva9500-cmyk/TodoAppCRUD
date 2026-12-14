@@ -1,0 +1,10 @@
+{
+  "name": "todo-one-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix TodoApp run dev",
+    "build": "npm --prefix TodoApp run build",
+    "lint": "npm --prefix TodoApp run lint",
+    "preview": "npm --prefix TodoApp run preview"
+  }
+}
